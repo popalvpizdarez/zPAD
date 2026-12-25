@@ -1,5 +1,12 @@
 # zPAD 1.6.0
 
+Запустите джингл. Музыка станет тише и вернётся к прежней громкости в конце.  
+Trigger a jingle and let the music dip until it ends.
+
+![macOS](https://img.shields.io/badge/macOS-14%2B-303747) ![Apple silicon](https://img.shields.io/badge/Apple_silicon-arm64-303747) [![DMG downloads](https://img.shields.io/github/downloads/popalvpizdarez/zPAD/v1.6.0/zPAD-1.6.0-macOS-arm64.dmg?label=DMG&color=19866c)](https://github.com/popalvpizdarez/zPAD/releases/tag/v1.6.0)
+
+[KoSTudio · Установка / Install](https://kostudio.art/downloads/zpad/installation.html) · [Сообщить об ошибке / Report a bug](https://github.com/popalvpizdarez/zPAD/issues/new?template=bug.yml) · [Предложить идею / Suggest a feature](https://github.com/popalvpizdarez/zPAD/issues/new?template=idea.yml)
+
 [Скачать для Mac · Download DMG](https://github.com/popalvpizdarez/zPAD/releases/download/v1.6.0/zPAD-1.6.0-macOS-arm64.dmg)  |  [Руководство · Guide](zPAD-Guide.pdf)
 
 **macOS может заблокировать первый запуск · macOS may block first launch**  
@@ -10,6 +17,10 @@
 *Пример расположения окон · Demo layout · [Apple Music](https://support.apple.com/ru-ru/guide/music/mus71d7dcfce/mac)*
 
 [Разрешения macOS · macOS permissions (PDF)](zPAD-Permissions.pdf)
+
+![Демонстрация / Animated example](demo.gif)
+
+*Иллюстрация работы · Animated example · DMG = GitHub downloads of v1.6.0 for Mac.*
 
 ## Пэды для эфира и сцены
 
@@ -124,3 +135,17 @@ With consent, the app sends its name and a random first-launch ID to kostudio.ar
 [Apple · Безопасность macOS / macOS security](https://support.apple.com/en-us/102445)
 
 © 2026 Kirill Kost aka 40a · KoSTudio.art
+
+## Ещё от KoSTudio · More apps
+
+- [zMIX](https://github.com/popalvpizdarez/zMIX) — Плавно переключайте звук между двумя приложениями, например «Музыкой» и VLC. Crossfade between two Mac apps, such as Apple Music and VLC.
+- [zMUZ](https://github.com/popalvpizdarez/zMUZ) — Найдите фрагмент на волне и зациклите его. Нужен локальный файл без DRM. See the waveform and loop a passage in a local track from Apple Music.
+
+[Все приложения / All apps](https://kostudio.art/apps/) · [Поддержать разработку / Support development](https://github.com/popalvpizdarez/popalvpizdarez/blob/main/SUPPORT.md)
+
+## Планы и версии · Roadmap and versions
+
+[История версий / Release history](https://github.com/popalvpizdarez/zPAD/releases) · [Открытые вопросы / Open issues](https://github.com/popalvpizdarez/zPAD/issues)
+
+Сейчас собираем отзывы о работе на разных версиях macOS. В предложении опишите, что вы делаете и на каком шаге возникает трудность.  
+We’re collecting compatibility reports across macOS versions. Tell us what you tried and where you got stuck.

@@ -1,0 +1,44 @@
+---
+name: Ошибка / Bug report
+description: zPAD · Ошибка / Bug report
+title: "[zPAD] "
+body:
+- type: markdown
+  attributes:
+    value: Публичное обсуждение. Уберите личные данные из текста и снимков. / This
+      is public. Remove private data from text and screenshots.
+- type: input
+  id: version
+  attributes:
+    label: Версия приложения / App version
+    placeholder: 1.6.0
+  validations:
+    required: true
+- type: input
+  id: system
+  attributes:
+    label: macOS и чип / macOS and chip
+    placeholder: macOS, Apple M…
+  validations:
+    required: true
+- type: input
+  id: player
+  attributes:
+    label: Плеер и аудиоустройство / Player and audio device
+    placeholder: Apple Music, VLC…
+  validations:
+    required: false
+- type: textarea
+  id: steps
+  attributes:
+    label: Действия / Steps to reproduce
+    placeholder: Как повторить? / How can we reproduce this?
+  validations:
+    required: true
+- type: textarea
+  id: result
+  attributes:
+    label: Результат / Result
+    placeholder: Что ожидали и что произошло? / Expected and actual behavior
+  validations:
+    required: true
