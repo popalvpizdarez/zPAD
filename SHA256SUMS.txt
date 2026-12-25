@@ -1,0 +1,1 @@
+b134c3f1d746a94b9340714f7b983726bacacc8132e1ac835aec35ad4fe5cf79  zPAD-1.6.0-macOS-arm64.dmg
