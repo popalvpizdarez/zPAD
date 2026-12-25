@@ -2,9 +2,40 @@
 
 [Скачать для Mac · Download DMG](https://github.com/popalvpizdarez/zPAD/releases/download/v1.6.0/zPAD-1.6.0-macOS-arm64.dmg)  |  [Руководство · Guide](zPAD-Guide.pdf)
 
+**macOS может заблокировать первый запуск · macOS may block first launch**  
+[Установка и предупреждения Apple · Installation and Apple alerts (PDF)](zPAD-Install.pdf)
+
 ![zPAD · Демо / Demo](screen.png)
 
 ## Пэды для эфира и сцены
+
+### Установка на Mac
+
+> Приложение zPAD бесплатно и не требует ключа. Эта сборка не подписана сертификатом Developer ID и не прошла нотариальную проверку Apple. При первом запуске macOS может сообщить, что не удалось проверить разработчика или проверить приложение на наличие вредоносного ПО.
+
+1. Скачайте zPAD-1.6.0-macOS-arm64.dmg из раздела Assets этого релиза на GitHub. Закройте предыдущую версию приложения.
+
+2. Если файл в «Загрузках», выполните команду в «Терминале». Сравните все 64 символа результата со значением SHA-256 ниже. Если они различаются, удалите файл. Совпадение подтверждает целостность файла, но не гарантирует его безопасность.
+
+   ~~~sh
+   shasum -a 256 ~/Downloads/zPAD-1.6.0-macOS-arm64.dmg
+   ~~~
+   SHA-256  
+   `b134c3f1d746a94b9340714f7b983726bacacc8132e1ac835aec35ad4fe5cf79`
+
+3. Откройте DMG, перетащите zPAD в «Программы» и извлеките образ. Откройте zPAD из «Программ». Если приложение запустилось, установка завершена.
+
+### Если macOS заблокировала запуск
+
+1. Если macOS не смогла проверить разработчика или приложение, закройте предупреждение. Продолжайте только при доверии к источнику. Откройте меню Apple → «Системные настройки» → «Конфиденциальность и безопасность».
+
+2. Прокрутите до раздела «Безопасность». Рядом с zPAD нажмите «Открыть», затем «Всё равно открыть». В некоторых версиях кнопка называется «Подтвердить вход». Подтвердите запуск и при запросе введите пароль своего Mac.
+
+3. Кнопка доступна около часа после попытки запуска. Если её нет, снова откройте приложение и вернитесь в настройки. На рабочем Mac обратитесь к администратору. Исключение действует только для этого приложения. Отключать Gatekeeper не нужно.
+
+> **Если macOS сообщает, что приложение повреждено, навредит компьютеру или содержит вредоносное ПО, не открывайте его и не добавляйте исключение.**
+
+[Инструкция Apple](https://support.apple.com/ru-ru/guide/mac-help/mh40616/mac)
 
 **Первый запуск**  
 Перетащите локальный файл из Finder или трек из «Музыки» на пэд. Нажмите цифру на клавиатуре, чтобы запустить джингл. В режиме удержания звук остановится, когда вы отпустите клавишу.
@@ -15,13 +46,38 @@
 **Требования и разрешения**  
 Apple silicon · macOS 14.0+  /  Для системного приглушения нужны macOS 14.2 или новее и разрешение на запись системного аудио. Для управления «Музыкой» разрешите автоматизацию. Потоковые треки без локального файла не загружаются.
 
-**Установка**  
-Бесплатно, без ключа. Откройте DMG, перенесите приложение в «Программы» и извлеките образ. Закройте прежнюю версию перед запуском. Сборка с локальной подписью, без Developer ID и нотариального заверения Apple. macOS может заблокировать запуск. Сверьте SHA-256 с релизом.
-
 **Статистика и поддержка**  
 С вашего согласия приложение отправит на kostudio.art название и случайный номер первого запуска. Счётчик хранит название и хеш номера. Отказ не влияет на функции. Крестик закрывает Donate до перезапуска. Откройте или скопируйте адрес, чтобы отключить напоминание. Donate останется в меню.
 
 ## Sound pads for live shows
+
+### Install on Mac
+
+> zPAD is free and requires no activation key. This build has no Apple Developer ID signature or Apple notarization. On first launch, macOS may say it cannot verify the developer or check the app for malicious software.
+
+1. Download zPAD-1.6.0-macOS-arm64.dmg from Assets in this GitHub release. Quit the previous version of the app.
+
+2. If the file is in Downloads, run this command in Terminal. Compare all 64 characters of the result with the SHA-256 value below. Delete the file if they differ. A match confirms file integrity but does not guarantee safety.
+
+   ~~~sh
+   shasum -a 256 ~/Downloads/zPAD-1.6.0-macOS-arm64.dmg
+   ~~~
+   SHA-256  
+   `b134c3f1d746a94b9340714f7b983726bacacc8132e1ac835aec35ad4fe5cf79`
+
+3. Open the DMG, drag zPAD into Applications and eject the disk image. Open zPAD from Applications. If it starts, installation is complete.
+
+### If macOS blocks the app
+
+1. If macOS cannot verify the developer or check the app, dismiss the alert. Continue only if you trust the source. Open the Apple menu → System Settings → Privacy & Security.
+
+2. Scroll down to Security. Find zPAD, click Open Anyway and confirm by clicking Open. Enter your Mac login password if prompted.
+
+3. The button is available for about an hour after the launch attempt. If missing, try opening the app again and return to Settings. On a managed Mac, contact your administrator. The exception applies only to this app. Leave Gatekeeper enabled.
+
+> **If macOS says the app is damaged, will harm your computer or contains malware, do not open it or add an exception.**
+
+[Apple Support](https://support.apple.com/en-us/guide/mac-help/mh40616/mac)
 
 **Getting started**  
 Drop a local file from Finder or a track from Music onto a pad. Press its number key to play a jingle. In hold mode, release the key to stop.
@@ -31,9 +87,6 @@ Organize sounds into banks and set colors, volume and trim points. zPAD lowers M
 
 **Requirements and permissions**  
 Apple silicon · macOS 14.0+  /  System ducking requires macOS 14.2 or later and system audio capture permission. Allow Automation to control Music. Streaming tracks without local files cannot be loaded.
-
-**Installation**  
-Free, no activation key. Open the DMG, drag the app to Applications and eject the disk image. Quit the older version before opening. Ad hoc signed, without Developer ID or Apple notarization. macOS may block launch. Compare the SHA-256 checksum with the release.
 
 **Statistics and support**  
 With consent, the app sends its name and a random first-launch ID to kostudio.art. The counter stores the name and a hash of the ID. Declining has no effect on features. Close Donate until next launch or open or copy a wallet address to stop reminders. Donate stays in the app menu.
