@@ -5,9 +5,27 @@
 **macOS может заблокировать первый запуск · macOS may block first launch**  
 [Установка и предупреждения Apple · Installation and Apple alerts (PDF)](zPAD-Install.pdf)
 
-![zPAD · Демо / Demo](screen.png)
+![zPAD + Apple Music MiniPlayer](setup.png)
+
+*Пример расположения окон · Demo layout · [Apple Music](https://support.apple.com/ru-ru/guide/music/mus71d7dcfce/mac)*
+
+[Разрешения macOS · macOS permissions (PDF)](zPAD-Permissions.pdf)
 
 ## Пэды для эфира и сцены
+
+Запустите трек в «Музыке», выберите «Только Music» и нажмите пэд 02. На время джингла музыка станет тише.
+
+### Разрешения macOS
+
+Откройте «Системные настройки» → «Конфиденциальность и безопасность». Запустите нужную функцию и подтвердите запрос macOS. Выдавайте доступ только для тех функций, которыми пользуетесь.
+
+- **Автоматизация → Музыка.** Нужна для загрузки выбранного трека из «Музыки» и изменения громкости. При запуске пэда zPAD приглушает музыку, а затем возвращает прежний уровень. Для локальных файлов из Finder без управления «Музыкой» этот доступ не нужен.
+
+- **Запись экрана и системного звука.** Только для режима «Весь звук Mac» на macOS 14.2 и новее. Разрешите запись только системного звука, чтобы приглушать другие приложения. zPAD обрабатывает звук на Mac без сохранения записи. Для режима «Только Music» достаточно автоматизации.
+
+- **Универсальный доступ.** Только для привязки окон. zPAD определяет положение окна «Музыки» и перемещает его вместе с панелью пэдов. Для запуска джинглов этот доступ не нужен.
+
+Если вы уже отказали, откройте соответствующий раздел и включите приложение. В «Автоматизации» раскройте его и отметьте нужный плеер. Если записи ещё нет, повторите действие в приложении. При запросе macOS перезапустите его.
 
 ### Установка на Mac
 
@@ -43,13 +61,26 @@
 **Возможности**  
 Разложите звуки по банкам, настройте цвет, громкость и границы фрагмента. Во время джингла zPAD приглушает «Музыку» или весь звук Mac, затем возвращает громкость. Esc останавливает пэд.
 
-**Требования и разрешения**  
-Apple silicon · macOS 14.0+  /  Для системного приглушения нужны macOS 14.2 или новее и разрешение на запись системного аудио. Для управления «Музыкой» разрешите автоматизацию. Потоковые треки без локального файла не загружаются.
+**Требования.** Mac с чипом Apple и macOS 14.0 или новее. Треки из стриминга без локального файла загрузить нельзя.
 
 **Статистика и поддержка**  
 С вашего согласия приложение отправит на kostudio.art название и случайный номер первого запуска. Счётчик хранит название и хеш номера. Отказ не влияет на функции. Крестик закрывает Donate до перезапуска. Откройте или скопируйте адрес, чтобы отключить напоминание. Donate останется в меню.
 
 ## Sound pads for live shows
+
+Play a track in Music, select Music-only ducking and press pad 02. The music fades down while the jingle plays.
+
+### macOS permissions
+
+Open System Settings → Privacy & Security. Use the feature to trigger its macOS prompt. Allow only the permissions for features you use.
+
+- **Automation → Music.** Lets zPAD load the selected Music track, lower the volume during a jingle and restore it afterwards. You can use local files from Finder without controlling Music.
+
+- **Screen & System Audio Recording.** Only for the all-Mac audio mode on macOS 14.2 or later. Allow system audio only so zPAD can lower other apps’ sound. Audio is processed locally without saving a recording. Music-only ducking uses Automation instead.
+
+- **Accessibility.** Only for linking windows. zPAD reads the Music window position and moves it along with the pads. Playing jingles does not require this permission.
+
+If you previously declined, enable the app in the relevant section. Under Automation, expand the app and enable the player. If it is missing, use the feature again. Relaunch the app if macOS asks.
 
 ### Install on Mac
 
@@ -85,8 +116,7 @@ Drop a local file from Finder or a track from Music onto a pad. Press its number
 **Features**  
 Organize sounds into banks and set colors, volume and trim points. zPAD lowers Music or system audio while a pad plays and restores the level afterwards. Esc stops playback.
 
-**Requirements and permissions**  
-Apple silicon · macOS 14.0+  /  System ducking requires macOS 14.2 or later and system audio capture permission. Allow Automation to control Music. Streaming tracks without local files cannot be loaded.
+**Requirements.** Apple silicon Mac with macOS 14.0 or later. Streaming tracks without a local file cannot be loaded.
 
 **Statistics and support**  
 With consent, the app sends its name and a random first-launch ID to kostudio.art. The counter stores the name and a hash of the ID. Declining has no effect on features. Close Donate until next launch or open or copy a wallet address to stop reminders. Donate stays in the app menu.
